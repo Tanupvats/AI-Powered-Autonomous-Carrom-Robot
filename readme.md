@@ -144,3 +144,6 @@ $$v = \frac{360\text{mm}}{3\text{s}} = 120\text{mm/s}$$
 * **The "Homing" Factor:** Always ensure the arm starts from the exact same physical end-stop before every shot to prevent "coordinate drift" over multiple rounds.
 
 ---
+## Author
+
+**Tanup Vats**
