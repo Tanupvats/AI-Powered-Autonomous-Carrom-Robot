@@ -82,7 +82,6 @@ The physical robot consists of two primary components controlled by an **L298N H
   * **Positioning:** A high-torque **BO (Battery Operated) Gear Motor** moves the arm linearly along the rail.
   * **Striking:** An **Automotive Central Locking Actuator** provides a high-velocity punch to execute the shot.
 
-*Figure 4: BO Motor (Yellow) and Automotive Actuator (Black) assembly.*
 
 ### Dynamics Translation
 
@@ -105,9 +104,10 @@ $$t_{ms} = \frac{d_{physical}}{v_{measured}} \times 1000$$
 
 1.  **Hardware:** Wire the L298N driver to the Arduino pins (5, 6, 7, 8, 9) and connect your high-current power source.
 2.  **Firmware:** Upload the `CarromFirmware.ino` to your Arduino.
-3.  **Environment:** \`\`\`bash
+3.  **Environment:** 
+    
+    ```bash
     pip install ultralytics opencv-python pyserial numpy
-    ```
     ```
 4.  **Run:** Execute the master script. You will be prompted to either flash the firmware or proceed directly to the live webcam shot calculation.
     ```bash
@@ -134,7 +134,6 @@ $$v = \frac{D_{actual}}{T_{test}}$$
 **Example:**
 If your arm travels **360mm** in **3 seconds**, your velocity is:
 $$v = \frac{360\text{mm}}{3\text{s}} = 120\text{mm/s}$$
-
 
 
 ### Pro-Tips for High Precision
