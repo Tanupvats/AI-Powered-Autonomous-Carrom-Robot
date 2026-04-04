@@ -28,7 +28,7 @@ This project implements an end-to-end robotic system capable of perceiving a phy
 
 ##  System Architecture
 
-![Architecture](system_architecture.png)]()
+[![Architecture](system_architecture.png)]()
 
 The project is structured into a modular 5-layer architecture to ensure clean separation between perception, logic, and physical actuation:
 
@@ -44,25 +44,25 @@ The project is structured into a modular 5-layer architecture to ensure clean se
 
 ##  Object Detection Training
 
-![Training](training.gif)]()
+[![Training](training.gif)]()
 
 ### 1\. Object Detection (YOLOv8)
 
 The "Brain" utilizes a custom-trained YOLOv8 model to identify pockets (anchors), coins (targets/obstacles), and the Queen.
 
-![coin_detection](detected_output_0.jpg)]()
+[![coin_detection](detected_output_0.jpg)]()
 
 ### 2\. Geometric Baseline Extraction
 
 Using HSV color segmentation and circularity filtering, the system isolates the red baseline circles. It then groups them to identify the valid striker lines.
 
-![Stricker_line_detection](striker_lines_corrected.jpg)]()
+[![Stricker_line_detection](striker_lines_corrected.jpg)]()
 
 ### 3\. Global Kinematic Planning
 
 The solver evaluates every possible pocket-coin pair across all four baselines, checking for path occlusions and ranking shots by difficulty.
 
-![Shot_selection_all_lines](kinematic_plan_output.jpg)]()
+[![Shot_selection_all_lines](kinematic_plan_output.jpg)]()
 
 ### 4\. Specialized Side Analysis
 
